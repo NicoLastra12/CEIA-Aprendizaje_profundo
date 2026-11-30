@@ -1,7 +1,7 @@
 [project]
 name = "ceia-aprendizaje-profundo"
 version = "0.1.0"
-requires-python = ">=3.11"
+requires-python = ">=3.11,<3.14"
 dependencies = [
     "ipykernel>=7.4.0",
     "matplotlib>=3.11.2",
@@ -13,5 +13,13 @@ dependencies = [
     "torch>=2.14.1",
     "xgboost>=3.2.0",
 ]
+
+[[tool.uv.index]]
+name = "pytorch-cu132"
+url = "https://download.pytorch.org/whl/cu132"
+explicit = true
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cu132" }]
 
 
