@@ -15,11 +15,18 @@ dist/
 data/
 datasets/
 
+# Dataset del TP3 (lo descarga la propia notebook)
+TP3/archivo.zip
+TP3/datos_zip
+
 # Pesos de modelos y checkpoints (pueden pesar cientos de MB)
 *.pt
 *.pth
 *.ckpt
 checkpoints/
+
+# Excepcion: modelos entrenados del TP3, la notebook los descarga del repositorio
+!TP3/modelos/*.pt
 
 # Logs de entrenamiento
 runs/
